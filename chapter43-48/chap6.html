@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chapter 43-48</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <!DOCTYPE html>
+    <html>
+
+    <head>
+        <title>Click Event</title>
+    </head>
+
+    <body>
+
+        <!-- This is a simple click event example -->
+        <h2>Click Event Example</h2>
+        <a href="#" onclick="showAlert()">Click Here</a>
+
+        <!-- This is an image click event example -->
+        <h2 style="text-align: center;">Mobile Phones</h2>
+
+        <div class="mobile-container">
+
+            <img src="https://mobiledevices.com.pk/images/oppo/oppo-find-x9-pro-titanium-charcoal.webp"
+                onclick="showMessage()">
+
+            <img src="https://zmobiles.pk/_next/image/?url=https%3A%2F%2Fcdn.zmobiles.pk%2Fuploads%2F2026%2F11%2Fxiaomi-redmi-17-2-TL7etCMp.webp&w=1920&q=75"
+                onclick="showMessage()">
+
+            <img src="https://images.priceoye.pk/oppo-a6-pro-pakistan-priceoye-4ztwe.jpg" onclick="showMessage()">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRM2msq-_X95mmlWzplL4g-GBFCenC3hRvzqijdOUEpnUXFqb5jeOJCxdk&s=10"
+                onclick="showMessage()">
+
+        </div>
+
+
+        <!-- This is a table with delete functionality -->
+        <h2 style="text-align: center;">Student Records</h2>
+
+        <table>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Class</th>
+                <th>Action</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Ali</td>
+                <td>10</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Ahmed</td>
+                <td>9</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Sara</td>
+                <td>10</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Ayesha</td>
+                <td>8</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+            <tr>
+                <td>5</td>
+                <td>Hassan</td>
+                <td>9</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+            <tr>
+                <td>6</td>
+                <td>Fatima</td>
+                <td>10</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+            <tr>
+                <td>7</td>
+                <td>Usman</td>
+                <td>8</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+            <tr>
+                <td>8</td>
+                <td>Zainab</td>
+                <td>9</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+            <tr>
+                <td>9</td>
+                <td>Hamza</td>
+                <td>10</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+            <tr>
+                <td>10</td>
+                <td>Maryam</td>
+                <td>8</td>
+                <td><button onclick="deleteRow(this)">Delete</button></td>
+            </tr>
+
+        </table>
+
+
+        <!-- This is an image hover event example -->
+
+        <div class="image-container">
+
+            <h2>Move Your Mouse Over the Image</h2>
+
+            <img src="https://img.magnific.com/free-vector/cute-caterpillar-standing-cartoon-vector-icon-illustration-animal-nature-icon-concept-isolated-flat_138676-8297.jpg?semt=ais_hybrid&w=740&q=80"
+                onmouseover="changeImage(this)" onmouseout="restoreImage(this)"
+                data-original="https://img.magnific.com/free-vector/cute-caterpillar-standing-cartoon-vector-icon-illustration-animal-nature-icon-concept-isolated-flat_138676-8297.jpg?semt=ais_hybrid&w=740&q=80"
+                data-hover="https://img.magnific.com/premium-photo/cute-blue-yellow-watercolor-butterfly-character-illustration-nursery-decor-kids-design_1286611-27948.jpg?semt=ais_hybrid&w=740&q=80">
+        </div>
+
+        <!-- Counter Container -->
+
+        <div class="counter-container">
+
+            <h2>Counter: <span id="counter">0</span></h2>
+
+            <button class="increase" onclick="increaseCounter()">
+                Increase
+            </button>
+
+            <button class="decrease" onclick="decreaseCounter()">
+                Decrease
+            </button>
+
+        </div>
+
+        <script src="./chap6.js"></script>
+        <!-- Back to Home Link -->
+        <a href="../index.html" style="
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #202b50;
+    color: #ffffff;
+    text-decoration: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    margin: 15px;
+    transition: background-color 0.3s ease;">
+            ← Back to Home
+        </a>
+    </body>
+
+    </html>
